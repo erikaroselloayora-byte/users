@@ -66,7 +66,7 @@ public class Users {
 	public void Connect() {
 		try {
 			Class.forName("com.mysql.cj.jdbc.Driver");
-			String url = "jdbc:mysql://localhost:3307/dbjoes?characterEncoding=utf8";
+			String url = "jdbc:mysql://192.168.1.212:3306/dbjoes?characterEncoding=utf8";
 			String username = "alumno";
 			String password = "alumno";
 			con = DriverManager.getConnection(url, username, password);
